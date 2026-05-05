@@ -17,15 +17,15 @@ const initialState = {
   theme: storage.get('theme', 'dark'),
   syllabus: storage.get('syllabus', createSyllabusData()),
   studyLog: storage.get('studyLog', {}),
-  weeklyTarget: storage.get('weeklyTarget', 35),
+  weeklyTarget: storage.get('weeklyTarget', 40),
   streak: storage.get('streak', { count: 0, lastDate: null }),
   planner: storage.get('planner', { daily: {}, weekly: {} }),
   mockTests: storage.get('mockTests', []),
   currentAffairs: storage.get('currentAffairs', []),
   habits: storage.get('habits', {}),
   examDates: storage.get('examDates', {
-    sbiPo: '2026-12-15',
-    rbiGradeB: '2027-03-20',
+    sbiPo: '2026-08-01',
+    rbiGradeB: '2026-06-13',
   }),
   pomodoroSettings: storage.get('pomodoroSettings', { work: 25, break: 5 }),
   // Track which day/week the planner is for, so we can auto-reset
